@@ -1,0 +1,29 @@
+pgbench (17.0)
+transaction type: multiple scripts
+scaling factor: 1
+query mode: simple
+number of clients: 1
+number of threads: 1
+maximum number of tries: 1
+number of transactions per client: 32365
+number of transactions actually processed: 32365/32365
+number of failed transactions: 0 (0.000%)
+latency average = 20.767 ms
+initial connection time = 4.680 ms
+tps = 48.152773 (without initial connection time)
+SQL script 1: /home/guest/yzheng2/sieve/read.sql
+ - weight: 1 (targets 50.0% of total)
+ - 16166 transactions (49.9% of total, tps = 24.051838)
+ - number of failed transactions: 0 (0.000%)
+ - latency average = 20.059 ms
+ - latency stddev = 13.223 ms
+SQL script 2: /home/guest/yzheng2/sieve/write.sql
+ - weight: 1 (targets 50.0% of total)
+ - 16199 transactions (50.1% of total, tps = 24.100935)
+ - number of failed transactions: 0 (0.000%)
+ - latency average = 21.473 ms
+ - latency stddev = 13.605 ms
+
+  total_blks_hit | total_blks_read | hit_ratio 
+----------------+-----------------+-----------
+         549436 |           52264 | .9131
